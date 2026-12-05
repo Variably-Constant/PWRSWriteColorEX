@@ -10,6 +10,21 @@ PWRSWriteColorEX's major and minor version are those of the PSWriteColorEX
 release whose commands and output it matches; its patch number may differ from
 PSWriteColorEX's.
 
+## [1.2.3] - 2026-12-05
+
+PWRSWriteColorEX 1.2.2, signed.
+
+### Changed
+
+- The module is signed. Every script, manifest and Windows library in it
+  carries an Authenticode signature from Variably Constant, timestamped, and
+  the .NET libraries from Microsoft keep Microsoft's. A signed catalog,
+  `PWRSWriteColorEX.cat`, covers every file of the module, so it imports where
+  the execution policy is `AllSigned`, and
+  `Install-PSResource -AuthenticodeCheck` accepts it.
+- The code is 1.2.2's: the package is 1.2.2's with its version and release
+  notes changed, and nothing rebuilt.
+
 ## [1.2.2] - 2026-11-06
 
 The commands, parameters and output of PSWriteColorEX 1.2.1, built with PWRS
@@ -245,6 +260,7 @@ written in Rust with [PWRS (PoWerRuSt)](https://github.com/Variably-Constant/PWR
   2.35 or later), macOS arm64 and x64, and FreeBSD x64, for PowerShell 7.4 or
   later and Windows PowerShell 5.1.
 
+[1.2.3]: https://www.powershellgallery.com/packages/PWRSWriteColorEX/1.2.3
 [1.2.2]: https://www.powershellgallery.com/packages/PWRSWriteColorEX/1.2.2
 [1.2.1]: https://www.powershellgallery.com/packages/PWRSWriteColorEX/1.2.1
 [1.2.0]: https://www.powershellgallery.com/packages/PWRSWriteColorEX/1.2.0
