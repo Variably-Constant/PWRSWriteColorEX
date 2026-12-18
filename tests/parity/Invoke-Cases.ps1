@@ -11,6 +11,10 @@ param(
 $ErrorActionPreference = 'Continue'
 Import-Module $ModulePath -Force -WarningAction SilentlyContinue -ErrorAction Stop
 $null = New-Item -ItemType Directory -Path $TestDir -Force
+# The cases run from the test folder, which holds an entry named out, so a completion that falls
+# back to file names shows as a difference.
+$null = New-Item -ItemType Directory -Path (Join-Path $TestDir 'out') -Force
+Set-Location -LiteralPath $TestDir
 
 # A value as text, with escape codes and line ends shown
 function Show-Value($Value) {

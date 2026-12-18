@@ -40,7 +40,7 @@ checksum = "55b192528385deda51ab4e216c018c9cc452a1a3ef31a14aee96910f49e6ace7"
 
 [[package]]
 name = "pwrs-write-color-ex"
-version = "1.2.2"
+version = "1.2.4"
 dependencies = [
  "PoWerRuSt",
  "subetha-core",

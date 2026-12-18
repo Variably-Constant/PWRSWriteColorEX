@@ -33,8 +33,8 @@ env:
   # cargo pwrs test fetches Pester 6.2.0 into the PWRS toolchain, which each job caches, and runs
   # the suites under it in both hosts; the FreeBSD job saves the same version for its shim
   PESTER_VERSION: '6.2.0'
-  # PSWriteColorEX 1.2.1, the module this one matches
-  PSWRITECOLOREX_REF: 4f63d21245f3403ae52d30c2fd908a09b328d9c1
+  # PSWriteColorEX 1.2.2, the module this one matches
+  PSWRITECOLOREX_REF: 9150b2406145f023d7b94dc1d438c4c65641a540
 
 jobs:
   windows:

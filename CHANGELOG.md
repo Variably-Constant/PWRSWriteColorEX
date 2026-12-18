@@ -10,6 +10,18 @@ PWRSWriteColorEX's major and minor version are those of the PSWriteColorEX
 release whose commands and output it matches; its patch number may differ from
 PSWriteColorEX's.
 
+## [1.2.4] - 2026-12-18
+
+The commands, parameters and output of PSWriteColorEX 1.2.2.
+
+### Fixed
+
+- Tab completion of a quoted color or gradient name. `-Color 'o` and
+  `-BackGroundGradient "su`, completed with Tab, list the matching names, as
+  they do without the quote. PowerShell hands a completer a quoted word with
+  both of its quotes, and only the opening one was removed, so nothing matched
+  and the completion list stayed empty.
+
 ## [1.2.3] - 2026-12-05
 
 PWRSWriteColorEX 1.2.2, signed.
@@ -260,6 +272,7 @@ written in Rust with [PWRS (PoWerRuSt)](https://github.com/Variably-Constant/PWR
   2.35 or later), macOS arm64 and x64, and FreeBSD x64, for PowerShell 7.4 or
   later and Windows PowerShell 5.1.
 
+[1.2.4]: https://www.powershellgallery.com/packages/PWRSWriteColorEX/1.2.4
 [1.2.3]: https://www.powershellgallery.com/packages/PWRSWriteColorEX/1.2.3
 [1.2.2]: https://www.powershellgallery.com/packages/PWRSWriteColorEX/1.2.2
 [1.2.1]: https://www.powershellgallery.com/packages/PWRSWriteColorEX/1.2.1

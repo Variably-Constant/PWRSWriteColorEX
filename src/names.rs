@@ -604,9 +604,10 @@ impl Cmdlet for ShowColorTable {
     }
 }
 
-/// The text typed so far, without an opening quote.
+/// The text typed so far, without its quotes: PowerShell passes a quoted
+/// word with both, as `'o'`.
 fn completion_word(word: &str) -> &str {
-    word.trim_start_matches(['\'', '"'])
+    word.trim_matches(['\'', '"'])
 }
 
 /// Every color name that starts with the text typed, in family order, each with its hex code.
@@ -733,6 +734,14 @@ profile_completers! {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn a_quoted_word_completes_as_its_text() {
+        assert_eq!(completion_word("'o'"), "o");
+        assert_eq!(completion_word("\"su\""), "su");
+        assert_eq!(completion_word("'o"), "o");
+        assert_eq!(completion_word("o"), "o");
+    }
 
     #[test]
     fn wildcards() {

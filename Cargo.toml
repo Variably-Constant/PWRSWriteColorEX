@@ -1,6 +1,6 @@
 [package]
 name = "pwrs-write-color-ex"
-version = "1.2.2"
+version = "1.2.4"
 authors = ["Mark Newton"]
 edition = "2024"
 rust-version = "1.98"
@@ -34,15 +34,9 @@ tags = [
     "Console", "Color", "Colour", "ANSI", "Terminal", "Output", "Formatting", "Logging", "TrueColor", "RGB", "CrossPlatform",
     "Windows", "Linux", "macOS", "FreeBSD", "PSEdition_Desktop", "PSEdition_Core", "Rust", "PSWriteColorEX",
 ]
-release-notes = """The commands, parameters and output of PSWriteColorEX 1.2.1, built with PWRS 1.0.0. Each \
-runspace that imports the module has its own registered color names and detected color support, as each \
-import of PSWriteColorEX has, so another runspace's import, such as ForEach-Object -Parallel's, neither \
-clears them nor sees them. Get-Help gives every parameter the default value PSWriteColorEX's help gives, and \
-Show-ColorTable -Name and Export-ColorProfile -Name take wildcards, as its do. A call reads which parameters \
-it was given only when it applies a style profile. With PWRS 1.0.0, importing the module loads no other \
-module, and a copy of the same version imported from another folder, as a module that bundles this one \
-imports it, stands down. In Windows PowerShell 5.1 the module cannot share a session with a module built by \
-PWRS 0.8.0 or earlier. The full list is in CHANGELOG.md: \
+release-notes = """The commands, parameters and output of PSWriteColorEX 1.2.2, built with PWRS 1.0.0. Tab \
+completion of a quoted color or gradient name, such as -Color 'o or -BackGroundGradient "su, lists the \
+matching names, as it does without the quote, where it listed nothing. The full list is in CHANGELOG.md: \
 https://github.com/Variably-Constant/PWRSWriteColorEX/blob/main/CHANGELOG.md"""
 
 # The module's native library, and a Rust library another PWRS module can link.
