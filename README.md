@@ -5,12 +5,12 @@
 <img src=".github/readme/tagline.svg" alt="Colored and styled console output for PowerShell, written in Rust.">
 
 [![PowerShell Gallery](https://img.shields.io/powershellgallery/v/PWRSWriteColorEX?label=gallery&style=flat-square)](https://www.powershellgallery.com/packages/PWRSWriteColorEX)
-[![Documentation](https://img.shields.io/badge/docs-wiki-blue.svg?style=flat-square)](https://markusmcnugen.github.io/PSWriteColorEX/)
+[![Documentation](https://img.shields.io/badge/docs-wiki-blue.svg?style=flat-square)](https://wiki.variablyconstant.com/pwrswritecolorex/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](https://github.com/Variably-Constant/PWRSWriteColorEX/blob/main/LICENSE)
 [![PowerShell](https://img.shields.io/badge/PowerShell-5.1%20%7C%207.4%2B-5391FE.svg?style=flat-square)](#platforms)
 [![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS%20%7C%20FreeBSD-555.svg?style=flat-square)](#platforms)
 
-**[Documentation](https://markusmcnugen.github.io/PSWriteColorEX/)** | [Getting started](https://markusmcnugen.github.io/PSWriteColorEX/docs/tutorial/getting-started/) | [Write-ColorEX reference](https://markusmcnugen.github.io/PSWriteColorEX/docs/reference/write-colorex/) | [PWRSWriteColorEX](https://markusmcnugen.github.io/PSWriteColorEX/docs/explanation/pwrswritecolorex/) | [PSWriteColorEX](https://github.com/MarkusMcNugen/PSWriteColorEX) | [PWRS](https://github.com/Variably-Constant/PWRS)
+**[Documentation](https://wiki.variablyconstant.com/pwrswritecolorex/)** | [Getting started](https://wiki.variablyconstant.com/pwrswritecolorex/tutorial/getting-started/) | [Write-ColorEX reference](https://wiki.variablyconstant.com/pwrswritecolorex/reference/write-colorex/) | [PWRSWriteColorEX](https://wiki.variablyconstant.com/pwrswritecolorex/explanation/pwrswritecolorex/) | [PSWriteColorEX](https://github.com/MarkusMcNugen/PSWriteColorEX) | [PWRS](https://github.com/Variably-Constant/PWRS)
 
 <img src=".github/readme/description.svg" alt="PWRSWriteColorEX is PSWriteColorEX written in Rust with PWRS (PoWerRuSt). It has the same commands, parameters, aliases and PSColorStyle class, and writes the same output, so a script written for PSWriteColorEX runs with it unchanged, in a fraction of the time. Its major and minor version are PSWriteColorEX's, and its patch number may differ.">
 
@@ -41,16 +41,16 @@
 
 ## Features
 
-- TrueColor, 256 and 16 colors, and the console's colors where the terminal has no ANSI support, with the best mode the terminal has chosen for you. See [Terminal compatibility](https://markusmcnugen.github.io/PSWriteColorEX/docs/reference/terminals/).
+- TrueColor, 256 and 16 colors, and the console's colors where the terminal has no ANSI support, with the best mode the terminal has chosen for you. See [Terminal compatibility](https://wiki.variablyconstant.com/pwrswritecolorex/reference/terminals/).
 - 129 color names in 44 families, hex codes, `rgb()`, `hsl()`, RGB arrays and color numbers, and names of your own with `Register-ColorName`.
-- [Gradients](https://markusmcnugen.github.io/PSWriteColorEX/docs/tutorial/gradients/) across the text and its background, blended to the last bit as PSWriteColorEX blends them: in eight color spaces, with placed stops, easing curves, bands, repeats and four directions, twenty-one [named gradients](https://markusmcnugen.github.io/PSWriteColorEX/docs/reference/colors-and-names/#named-gradients) such as Sunset and Ocean, and `Get-GradientColor` for a gradient's colors.
+- [Gradients](https://wiki.variablyconstant.com/pwrswritecolorex/tutorial/gradients/) across the text and its background, blended to the last bit as PSWriteColorEX blends them: in eight color spaces, with placed stops, easing curves, bands, repeats and four directions, twenty-one [named gradients](https://wiki.variablyconstant.com/pwrswritecolorex/reference/colors-and-names/#named-gradients) such as Sunset and Ocean, and `Get-GradientColor` for a gradient's colors.
 - Markup tags such as `[bold red]Error:[/]`, patterns colored where they match, strings split into colored parts, and links terminals open when clicked.
 - Bold, faint, italic, blink, reverse, crossed-out and overlined text, and underlines single, double, curly, dotted or dashed in a color of their own.
 - Padding, centering, cutting and wrapping that count wide characters, such as CJK and emoji, as 2 cells.
 - Style profiles (`PSColorStyle`), the built-in profiles behind the six message helpers, a default style, and profile files either module reads.
-- [Themes](https://markusmcnugen.github.io/PSWriteColorEX/docs/how-to/use-a-theme/) that restyle the profiles: Catppuccin, Solarized, Gruvbox, Dracula, Nord, One Dark, Tokyo Night and PowerShell's own colors, and the CSS color names.
+- [Themes](https://wiki.variablyconstant.com/pwrswritecolorex/how-to/use-a-theme/) that restyle the profiles: Catppuccin, Solarized, Gruvbox, Dracula, Nord, One Dark, Tokyo Night and PowerShell's own colors, and the CSS color names.
 - `Format-ColorEX` for colored text as strings, and `Show-ColorTable` views of the color names, the text styles, the 256-color chart and the style profiles.
-- A [cheat sheet](https://markusmcnugen.github.io/PSWriteColorEX/docs/reference/cheat-sheet/), also in PowerShell's help as `about_PWRSWriteColorEX`.
+- A [cheat sheet](https://wiki.variablyconstant.com/pwrswritecolorex/reference/cheat-sheet/), also in PowerShell's help as `about_PWRSWriteColorEX`.
 - Logging to a file under any of the 14 encoding names `-Encoding` takes, with the same bytes in Windows PowerShell 5.1 and PowerShell 7, and transcripts that record each line once.
 - `NO_COLOR`, `FORCE_COLOR`, `CLICOLOR`, `CLICOLOR_FORCE` and `TERM=dumb` honored.
 
@@ -79,7 +79,7 @@ Write-ColorSuccess 'Deployment completed' -LogFile 'deploy.log'
 
 <img src=".github/readme/quick-start.svg" alt="What these commands write: Hello World / Warning: Disk space low / RAINBOW / Error: could not reach db01 / Name, padded to 20 cells, then Value / Operation failed / Deployment completed">
 
-The [tutorial](https://markusmcnugen.github.io/PSWriteColorEX/docs/tutorial/getting-started/)
+The [tutorial](https://wiki.variablyconstant.com/pwrswritecolorex/tutorial/getting-started/)
 shows all examples with the colors and styles they write.
 
 ## Commands
@@ -201,7 +201,7 @@ The Linux libraries load on any distribution with glibc 2.35 or later. The x64 l
 
 ## Wiki
 
-The [PSWriteColorEX documentation](https://markusmcnugen.github.io/PSWriteColorEX/) covers both modules: a tutorial, how-to guides, a reference for every command and parameter, and explanations, with every example run through the module and shown in the colors it writes. [PWRSWriteColorEX](https://markusmcnugen.github.io/PSWriteColorEX/docs/explanation/pwrswritecolorex/) there covers this module's platforms, differences and parity.
+The [PSWriteColorEX documentation](https://wiki.variablyconstant.com/pwrswritecolorex/) covers both modules: a tutorial, how-to guides, a reference for every command and parameter, and explanations, with every example run through the module and shown in the colors it writes. [PWRSWriteColorEX](https://wiki.variablyconstant.com/pwrswritecolorex/explanation/pwrswritecolorex/) there covers this module's platforms, differences and parity.
 
 ## Credits
 
